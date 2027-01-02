@@ -41,6 +41,12 @@
 
 Если хочется не сухих картинок, а спокойного бережного диалога, его можно начать с Улей — [по этой ссылке](https://myulya.ru/ii-sobesednik/). А проще всего стартовать с бесплатного мини-разбора за 60 секунд: он открывается прямо на главной myulya.ru, без регистрации и длинных форм. Пара минут — и видно, как три ракурса складываются в одну картину.
 
+## Отдельные руководства и разборы 2027
+
+- [Расклад Таро на отношения (5 карт и пример вопроса)](https://myulya.ru/rasklad-taro-na-otnosheniya/) · [разбор в GitHub Pages](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/rasklad-taro-na-otnosheniya.html)
+- [Гадание Таро на 2027 год онлайн](https://myulya.ru/gadanie-na-2027-god-taro/) · [гайд в GitHub Pages](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/gadanie-taro-na-2027-god-onlajn.html)
+- [Единый план по методу Триады](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/triada-plan-2027.html) · [Совместимость по дате рождения](https://itechnoera-hub.github.io/prognoz-2027-tarot-numerology-guide/sovmestimost-po-date.html)
+
 ## Частые вопросы
 
 ### Можно ли объединить Таро, натальную карту и нумерологию в один прогноз?
